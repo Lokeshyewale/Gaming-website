@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Terms and Conditions | Gamics</title>
+  <style>
+    :root {
+      --yellow: #ffcc00;
+      --red: #ff4444;
+      --black: #0a0a0a;
+      --dark: #1a1a1a;
+      --glass: rgba(255, 255, 255, 0.05);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--black);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* Navbar */
+    .nav-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      backdrop-filter: blur(10px);
+      background: var(--glass);
+      border-bottom: 2px solid var(--yellow);
+    }
+
+    .navbar-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: bold;
+      color: var(--yellow);
+      letter-spacing: 1px;
+    }
+
+    .navbar-list {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .navbar-link {
+      position: relative;
+      color: #fff;
+      font-weight: 600;
+      padding: 8px 12px;
+      transition: color 0.3s;
+    }
+
+    .navbar-link::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: var(--yellow);
+      transition: 0.3s ease;
+    }
+
+    .navbar-link:hover {
+      color: var(--yellow);
+    }
+
+    .navbar-link:hover::after {
+      width: 100%;
+    }
+
+    .header-actions ion-icon {
+      font-size: 24px;
+      color: var(--yellow);
+      cursor: pointer;
+      margin-left: 15px;
+    }
+
+    .cart-badge {
+      background-color: var(--yellow);
+      color: #000;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 50%;
+      position: relative;
+      top: -10px;
+      right: 10px;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 26px;
+      color: var(--yellow);
+    }
+
+    /* Hero Heading */
+    .hero-heading {
+      text-align: center;
+      margin: 50px 20px 20px;
+      font-size: 2.2rem;
+      color: var(--yellow);
+      text-shadow: 0 0 15px rgba(255, 68, 68, 0.7);
+    }
+
+    /* Terms Container */
+    .terms-container {
+      max-width: 900px;
+      margin: 30px auto 50px;
+      background: var(--dark);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+      animation: fadeInUp 1s ease;
+    }
+
+    .terms-container h1 {
+      text-align: center;
+      color: var(--yellow);
+      margin-bottom: 10px;
+      font-size: 2.5rem;
+    }
+
+    .terms-container p {
+      text-align: center;
+      color: #ccc;
+      margin-bottom: 30px;
+    }
+
+    section {
+      margin-bottom: 30px;
+      background: #2c2c2c;
+      border-left: 5px solid var(--red);
+      padding: 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    section:hover {
+      background: #333;
+      border-left-color: var(--yellow);
+    }
+
+    h2 {
+      color: var(--yellow);
+      margin-bottom: 10px;
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* Animation */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar-list {
+        flex-direction: column;
+        background: #111;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        display: none;
+      }
+
+      .navbar-list.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .navbar-container {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="nav-wrapper">
+    <div class="navbar-container">
+      <a href="#" class="logo">Gamics</a>
+      <nav class="navbar">
+        <ul class="navbar-list" id="navLinks">
+          <li><a href="index.html" class="navbar-link">Home</a></li>
+          <li><a href="Gameplay.html" class="navbar-link">Gameplay</a></li>
+          <li><a href="#features" class="navbar-link">Features</a></li>
+          <li><a href="#shop" class="navbar-link">Shop</a></li>
+          <li><a href="#blog" class="navbar-link">Blog</a></li>
+          <li><a href="contact.html" class="navbar-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <ion-icon name="cart-outline"></ion-icon>
+        <span class="cart-badge">0</span>
+        <ion-icon name="search-outline"></ion-icon>
+        <ion-icon name="menu-outline" class="menu-toggle" id="menuToggle"></ion-icon>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Heading -->
+  <h1 class="hero-heading">🛡️ Terms and Conditions</h1>
+
+  <!-- Terms Container -->
+  <div class="terms-container">
+    <h1>Terms and Conditions</h1>
+    <p>Last updated: April 28, 2025</p>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <p>Welcome to Gamics! These Terms and Conditions govern your use of our website and services. By accessing or using our site, you agree to comply with these terms.</p>
+    </section>
+
+    <section>
+      <h2>2. User Responsibilities</h2>
+      <p>Users must behave respectfully while engaging on our platform. Any form of harassment, cheating, or exploiting bugs is strictly prohibited.</p>
+    </section>
+
+    <section>
+      <h2>3. Intellectual Property</h2>
+      <p>All content, including graphics, logos, and game data, is owned by Gamics and protected by copyright laws.</p>
+    </section>
+
+    <section>
+      <h2>4. Limitations of Liability</h2>
+      <p>We are not liable for any damages arising from the use of our platform, including data loss or service interruptions.</p>
+    </section>
+
+    <section>
+      <h2>5. Changes to Terms</h2>
+      <p>We reserve the right to update or modify these Terms and Conditions at any time. Please review them regularly.</p>
+    </section>
+
+    <section>
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about these Terms, please contact us at support@gamics.com.</p>
+    </section>
+  </div>
+
+  <script>
+    // Toggle mobile menu
+    document.getElementById('menuToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

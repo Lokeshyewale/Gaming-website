@@ -1,0 +1,11 @@
+{
+  "name": "gamics-master",
+  "version": "1.0.0",
+  "description": "Gaming website by Lokesh Yewale",
+  "main": "index.js",
+  "scripts": {
+    "dev": "live-server --entry-file=index.html"
+  },
+  "author": "Lokesh Yewale",
+  "license": "ISC"
+}
